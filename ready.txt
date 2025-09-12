@@ -1,0 +1,2 @@
+vi ready.txt
+print("hello deep learning")
